@@ -40,7 +40,7 @@
     "@iarna/toml": "^2.2.5",
     "@kyvejs/sdk": "1.0.2",
     "@kyvejs/types": "1.0.2",
-    "axios": "^0.27.2",
+    "axios": "^1.10.0",
     "bignumber.js": "^9.1.0",
     "commander": "^9.4.0",
     "dotenv": "^16.0.3",
